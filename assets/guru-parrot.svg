@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">Guru parrot mascot</title>
+  <desc id="desc">A bright, friendly cartoon parrot used as the Hindi Quest guide.</desc>
+  <g fill="none" fill-rule="evenodd">
+    <ellipse cx="146" cy="174" rx="68" ry="96" fill="#52d66f"/>
+    <ellipse cx="184" cy="104" rx="58" ry="58" fill="#66e47e"/>
+    <circle cx="220" cy="72" r="44" fill="#66e47e"/>
+    <ellipse cx="223" cy="71" rx="20" ry="18" fill="#ffffff"/>
+    <circle cx="228" cy="74" r="7" fill="#17324a"/>
+    <path d="M248 76c34 8 54 19 57 34 4 15-17 25-61 30-8-23-6-44 4-64Z" fill="#ffa52f"/>
+    <path d="M249 92c20 3 34 7 42 11-13 5-28 9-44 12-2-7-1-15 2-23Z" fill="#ff7f11"/>
+    <ellipse cx="126" cy="194" rx="26" ry="58" fill="#1c9f59" transform="rotate(-20 126 194)"/>
+    <ellipse cx="202" cy="187" rx="20" ry="50" fill="#1c9f59" transform="rotate(20 202 187)"/>
+    <path d="M168 186c46 14 85 38 115 70-36 6-70-8-104-43-10-11-14-20-11-27Z" fill="#0ea5a4"/>
+    <path d="M128 262c-6 28-12 42-18 42-6 0-8-15-4-44" stroke="#5f7f15" stroke-width="7" stroke-linecap="round"/>
+    <path d="M160 266c1 24 0 37-4 39-6 4-12-7-19-31" stroke="#5f7f15" stroke-width="7" stroke-linecap="round"/>
+    <path d="M150 45c19-23 48-32 88-29" stroke="#ff5d5d" stroke-width="12" stroke-linecap="round"/>
+    <ellipse cx="189" cy="104" rx="14" ry="10" fill="#ff9eb2" opacity="0.65"/>
+  </g>
+</svg>
