@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hindi Quest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&family=Nunito:wght@400;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <div class="hero__copy">
+          <p class="hero__eyebrow">Hindi Quest</p>
+          <h1>Explore Hindi through a magical treasure map.</h1>
+          <p class="hero__subtitle">
+            Tap a place on the island, hear the word out loud, and collect joyful Hindi discoveries.
+          </p>
+        </div>
+      </header>
+
+      <section class="map" aria-label="Hindi learning map">
+        <div class="map__overlay"></div>
+        <nav class="map__nodes" aria-label="Learning sections"></nav>
+
+        <aside class="guru" aria-label="Guru the parrot guide">
+          <img src="assets/guru-parrot.svg" alt="Guru the parrot mascot" class="guru__image" />
+          <div class="guru__bubble">
+            Hi Explorer! 🦜 Click a path to begin your Hindi quest!
+          </div>
+        </aside>
+      </section>
+
+      <section class="lesson-panel" aria-live="polite">
+        <div class="lesson-panel__header">
+          <div>
+            <p class="lesson-panel__eyebrow">Now exploring</p>
+            <h2 id="lesson-title">Swar Sagar</h2>
+          </div>
+          <button id="speak-all" class="pill-button" type="button">🔊 Play lesson</button>
+        </div>
+        <p id="lesson-description" class="lesson-panel__description"></p>
+        <div id="lesson-cards" class="lesson-grid"></div>
+      </section>
+    </main>
+
+    <template id="card-template">
+      <article class="lesson-card">
+        <div class="lesson-card__badge"></div>
+        <h3 class="lesson-card__title"></h3>
+        <p class="lesson-card__subtitle"></p>
+        <button class="pill-button lesson-card__speak" type="button">🔉 Hear it</button>
+      </article>
+    </template>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>

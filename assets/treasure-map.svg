@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Treasure map island background</title>
+  <desc id="desc">A playful treasure island with paths, beaches, and sea for the Hindi Quest homepage.</desc>
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8ce8ff" />
+      <stop offset="100%" stop-color="#5acdf0" />
+    </linearGradient>
+    <radialGradient id="land" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#e7ffab" />
+      <stop offset="100%" stop-color="#9cd268" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sea)" />
+  <g fill="#ffffff" fill-opacity="0.88">
+    <path d="M60 70c40-36 106-33 145 6 20-18 42-24 66-18 31 8 53 34 54 65H26C21 100 34 83 60 70Z"/>
+    <path d="M1240 72c34-24 81-22 113 7 24-18 51-22 75-14 26 8 49 30 55 58h-274c0-21 11-39 31-51Z"/>
+    <path d="M533 48c31-18 72-15 99 9 17-12 38-16 57-11 23 6 40 24 45 45H492c2-18 16-34 41-43Z"/>
+  </g>
+  <path d="M219 220c132-119 345-150 560-95 98 24 177 18 287 26 118 9 203 63 241 168 61 168 11 355-129 449-113 77-266 107-493 99-244-8-409-58-510-173C58 569 68 356 219 220Z" fill="url(#land)" stroke="#fff4d4" stroke-width="16"/>
+  <ellipse cx="221" cy="760" rx="150" ry="117" fill="#f8dfab" stroke="#fff4d4" stroke-width="12"/>
+  <ellipse cx="1360" cy="715" rx="124" ry="88" fill="#cce96c" stroke="#fff4d4" stroke-width="10"/>
+  <ellipse cx="158" cy="472" rx="140" ry="104" fill="#cce96c" stroke="#fff4d4" stroke-width="10"/>
+  <ellipse cx="1400" cy="260" rx="82" ry="58" fill="#cce96c" stroke="#fff4d4" stroke-width="8"/>
+  <path d="M349 374c146 75 292 48 440 22 109-20 208 10 298 75" fill="none" stroke="#fff8df" stroke-width="14" stroke-linecap="round" stroke-dasharray="18 24"/>
+  <path d="M320 688c154-79 335-58 493 9 155 67 271 37 393-17" fill="none" stroke="#fff8df" stroke-width="14" stroke-linecap="round" stroke-dasharray="18 24"/>
+  <g fill="#70b95b">
+    <circle cx="563" cy="257" r="53"/><circle cx="617" cy="242" r="37"/><circle cx="666" cy="266" r="39"/>
+    <circle cx="1057" cy="178" r="70"/><circle cx="1117" cy="195" r="47"/><circle cx="977" cy="205" r="52"/>
+    <circle cx="975" cy="645" r="57"/><circle cx="1047" cy="635" r="42"/><circle cx="917" cy="666" r="39"/>
+  </g>
+  <g fill="#efc25b">
+    <path d="M660 615l87-126 82 126z"/>
+    <rect x="699" y="532" width="96" height="44" rx="8"/>
+  </g>
+  <g>
+    <circle cx="291" cy="248" r="39" fill="#cfd4dd" stroke="#98a2b4" stroke-width="6"/>
+    <circle cx="638" cy="231" r="39" fill="#cfd4dd" stroke="#98a2b4" stroke-width="6"/>
+    <circle cx="1005" cy="320" r="39" fill="#cfd4dd" stroke="#98a2b4" stroke-width="6"/>
+    <circle cx="1241" cy="509" r="39" fill="#cfd4dd" stroke="#98a2b4" stroke-width="6"/>
+    <circle cx="901" cy="718" r="39" fill="#cfd4dd" stroke="#98a2b4" stroke-width="6"/>
+    <circle cx="470" cy="649" r="39" fill="#cfd4dd" stroke="#98a2b4" stroke-width="6"/>
+    <circle cx="649" cy="840" r="39" fill="#cfd4dd" stroke="#98a2b4" stroke-width="6"/>
+  </g>
+</svg>
